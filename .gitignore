@@ -1,0 +1,28 @@
+# build outputs
+build/
+dist/
+
+# Steinberg ASIO SDK: license forbids redistribution - fetch it locally
+# with scripts/fetch_deps.ps1 (dr_libs headers ARE committed; they are
+# public domain)
+third_party/ASIOSDK/
+third_party/asiosdk.zip
+
+# python
+__pycache__/
+*.pyc
+*.spec
+
+# test / session artifacts
+capture*/
+test_session*/
+*.wav
+!**/testdata/*.wav
+_xusbsim_manifest.txt
+_xusbsim_session.json
+
+# editor / os noise
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
